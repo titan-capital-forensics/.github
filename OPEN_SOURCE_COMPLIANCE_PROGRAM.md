@@ -1,9 +1,15 @@
+<p align="left">
+  <img src="https://raw.githubusercontent.com/OpenChain-Project/Image-Assets/master/Official/Conformance-Badge/ISO-IEC-5230-2020/OpenChain-ISOIEC5230-November-2024-badge.png" alt="OpenChain ISO/IEC 5230:2020 Self-Certified Conformant" height="72" />
+</p>
+
 # Open Source License Compliance Program (ISO/IEC 5230:2020)
 
 **Organization:** TITAN Capital Forensics LLC (New Mexico, USA — NM SOS Business ID `0008141707`)  
 **Headquarters:** Albuquerque, New Mexico, USA  
 **Document Version:** `1.0.0`  
 **Effective Date:** `2026-11-27`  
+**Conformance Status:** `Self-Certified Conformant — Welcomed to OpenChain Community of Conformance (2026-11-30)`  
+**US LLC D-U-N-S®:** `15-013-4411` (`150134411`)  
 **Next Scheduled Conformance Review (18-Month Cycle):** `2028-05-27` (or earlier upon material scope change)  
 **Compliance Inquiry Contact:** `audit@titancapitalforensics.com`  
 **Official Website:** `https://titancapitalforensics.com`
