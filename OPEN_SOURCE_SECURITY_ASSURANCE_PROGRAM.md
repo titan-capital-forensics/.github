@@ -44,7 +44,7 @@ All Program Participants (currently the Founder & Managing Member, and any futur
 - **Explicit Scope:** All publicly distributed open source Supplied Software maintained under `https://github.com/titan-capital-forensics`:
   1. `titan-statutory-mcp-gate` (`v1.0.1`, PyPI, Apache-2.0)
   2. `@titan-capital-forensics/statutory-cli` (`v0.2.1`, npm, MIT)
-  *(Internal private research/prototype repositories and unreleased builds are outside Supplied Software scope until formally promoted via the release gate.)*
+  *(Internal private repositories and the following non-package/pre-distribution public repositories are explicitly **outside** the current v1.0 Supplied Software scope per ISO/IEC 18974 § 4.1.4: `.github` [governance documentation only], `tool-center` [unmodified upstream contribution fork of `CycloneDX/tool-center` for merged PR #211 retaining upstream `CC-BY-SA-4.0`], `homebrew-tap` [packaging formula definitions pointing strictly to scoped releases], and `titan-sheets-excel-addin` [preview Office.js manifest to be brought under full SBOM/ISO 18974 scope prior to commercial marketplace distribution].)*
 - **Measurable Performance Metrics:**
   - `M1`: **100%** of Supplied Software releases accompanied by a CycloneDX 1.5 SBOM and Sigstore provenance attestation.
   - `M2`: **<= 2 business days** external vulnerability report acknowledgement; **<= 5 business days** triage; **<= 30 days** Critical/High remediation SLA.
