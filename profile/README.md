@@ -24,7 +24,7 @@ Albuquerque, New Mexico, USA (NM SOS Business ID `0008141707` · D-U-N-S® `15-0
 
 - **Zero-Egress Client-Side Execution:** All statutory engines execute locally inside the user's browser via WebAssembly and pure client-side verification — zero sensitive client workpapers, tax ledgers, PHI, or geospatial polygons are transmitted to or retained on remote servers (`CSP: connect-src 'none'`).
 - **Deterministic Precision:** `0-ULP` fixed-point `BigInt` statutory arithmetic, RFC 8785 canonical JSON serialization, SHA-256 Merkle inclusion trails, W3C WebCrypto Ed25519 digital signatures, and Z3 SMT formal invariant checking.
-- **Independent Open Standards:** Active alignments across OWASP CycloneDX, W3C (`DPVCG`, `WebAssembly CG`, `AI Agent Protocol CG`), OpenSSF, OpenChain ISO/IEC 5230:2020, FSFE REUSE 3.3, IETF, C2PA / Content Authenticity Initiative, and CERN Zenodo open archival specifications.
+- **Independent Open Standards:** Active alignments across OWASP CycloneDX, W3C (`DPVCG`, `WebAssembly CG`, `AI Agent Protocol CG`), OpenSSF, OpenChain [ISO/IEC 5230:2020](https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_COMPLIANCE_PROGRAM.md) & [ISO/IEC 18974:2023](https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md), FSFE REUSE 3.3, IETF, C2PA / Content Authenticity Initiative, and CERN Zenodo open archival specifications.
 
 ---
 
