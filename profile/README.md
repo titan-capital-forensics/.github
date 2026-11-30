@@ -1,14 +1,22 @@
 # TITAN Capital Forensics LLC
 
 **Deterministic Client-Side Zero-Egress Statutory Compliance & Cryptographic Audit Infrastructure**  
-Albuquerque, New Mexico, USA (NM SOS Business ID `0008141707`) · [titancapitalforensics.com](https://titancapitalforensics.com) · [Executive Dispatch (Substack)](https://titancapitalforensics.substack.com)
+Albuquerque, New Mexico, USA (NM SOS Business ID `0008141707` · D-U-N-S® `15-013-4411`) · [titancapitalforensics.com](https://titancapitalforensics.com) · [Executive Dispatch (Substack)](https://titancapitalforensics.substack.com)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17188/badge)](https://www.bestpractices.dev/en/projects/17188)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/titan-capital-forensics/titan-statutory-mcp-gate/badge)](https://scorecard.dev/viewer/?uri=github.com/titan-capital-forensics/titan-statutory-mcp-gate)
 [![REUSE status](https://api.reuse.software/badge/github.com/titan-capital-forensics/titan-statutory-mcp-gate)](https://api.reuse.software/info/github.com/titan-capital-forensics/titan-statutory-mcp-gate)
+[![OpenChain ISO/IEC 5230:2020](https://img.shields.io/badge/OpenChain-ISO%2FIEC%205230%3A2020%20Conformant-006699.svg)](https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_COMPLIANCE_PROGRAM.md)
 [![Glama MCP Server](https://glama.ai/mcp/servers/titan-capital-forensics/titan-statutory-mcp-gate/badges/score.svg)](https://glama.ai/mcp/servers/titan-capital-forensics/titan-statutory-mcp-gate)
 [![PyPI](https://img.shields.io/pypi/v/titan-statutory-mcp-gate?label=PyPI&color=1f5e4b)](https://pypi.org/project/titan-statutory-mcp-gate/)
 [![npm](https://img.shields.io/npm/v/@titan-capital-forensics/statutory-cli?label=npm&color=1f5e4b)](https://www.npmjs.com/package/@titan-capital-forensics/statutory-cli)
+
+
+<p align="left">
+  <a href="https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_COMPLIANCE_PROGRAM.md">
+    <img src="https://raw.githubusercontent.com/OpenChain-Project/Image-Assets/master/Official/Conformance-Badge/ISO-IEC-5230-2020/OpenChain-ISOIEC5230-November-2024-badge.png" alt="OpenChain ISO/IEC 5230:2020 Self-Certified Conformant" height="64" />
+  </a>
+</p>
 
 ---
 
