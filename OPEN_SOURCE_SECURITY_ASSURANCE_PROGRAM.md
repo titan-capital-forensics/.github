@@ -4,7 +4,7 @@
 **Headquarters:** Albuquerque, New Mexico, USA  
 **Document Version:** `1.0.0`  
 **Effective Date:** `2026-11-30`  
-**Conformance Status:** `Self-Certified Conformant — OpenChain ISO/IEC 18974:2023 (Submitted 2026-11-30)`  
+**Conformance Status:** `Self-Certified Conformant — OpenChain ISO/IEC 18974:2023 (Effective 2026-11-30)`  
 **Next Scheduled Conformance Review (18-Month Cycle):** `2028-05-30` (or earlier upon material scope change)  
 **External Security & Vulnerability Contact:** `audit@titancapitalforensics.com`  
 **RFC 9116 Machine-Readable Security Pointer:** `https://titancapitalforensics.com/.well-known/security.txt`  
@@ -24,7 +24,7 @@ TITAN Capital Forensics LLC ("TITAN") maintains this formal Open Source Security
 5. Publish verifiable cryptographic build provenance (`PEP 740` / `SLSA v1` via Sigstore) alongside every public package release.
 
 ### 1.2 Policy Communication Procedure (`§ 4.1.1`)
-This policy is published canonically in `https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md`, mirrored automatically to `https://gitlab.com/titan-capital-forensics/organization-profile`, and linked from the organization's `profile/README.md`, `SECURITY.md`, and `CONTRIBUTING.md`. All Program Participants MUST review and acknowledge this policy upon onboarding and at every periodic review cycle before authoring, reviewing, or releasing Supplied Software.
+This policy is published canonically in `https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md`, mirrored automatically to `https://gitlab.com/titan-capital-forensics/organization-profile`, and linked from the organization's `profile/README.md`, `SECURITY.md`, and `CONTRIBUTING.md`. All Program Participants MUST review and record dated acknowledgement of this policy and measurable role competency criteria in [`compliance/PARTICIPANT_COMPETENCE_AND_POLICY_ACKNOWLEDGEMENT_RECORD.md`](compliance/PARTICIPANT_COMPETENCE_AND_POLICY_ACKNOWLEDGEMENT_RECORD.md) upon onboarding and at every periodic review cycle.
 
 ### 1.3 Roles, Responsibilities, Competencies & Periodic Reviews (`§ 4.1.2`)
 | Role | Assigned Participant | Core Security Assurance Responsibilities | Required Competencies | Assessed Competence Evidence |
@@ -53,12 +53,12 @@ All Program Participants (currently the Founder & Managing Member, and any futur
 - **Continuous Improvement Evidence:** Immutable Git commit history, GitHub Actions run logs, OpenSSF Best Practices `#17188` records, and dated entries in `compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md`.
 
 ### 1.6 Security Assurance Verification & Operational Methods (`§ 4.1.5`)
-1. **Structural & Technical Threat Identification:** Every Supplied Software component undergoes deterministic architecture and parser threat review (zero-egress boundary, strict `<= 2 MiB` streaming payload limits, `10s` wall-clock timeouts, strict RFC 8032 Ed25519 signature verification, zero external runtime dependencies where feasible).
+1. **Structural & Technical Threat Identification:** Every Supplied Software component undergoes formal structural and technical threat modeling documented in [`compliance/THREAT_MODEL_SUPPLIED_OSS.md`](compliance/THREAT_MODEL_SUPPLIED_OSS.md) (covering zero-egress boundaries, `<= 2 MiB` streaming payload limits, `10s` wall-clock timeouts, strict RFC 8032 Ed25519 verification, transitive dependency elimination, and OIDC/Sigstore build hardening).
 2. **Detecting Known Vulnerabilities:** Continuous automated scanning via **GitHub Dependabot Security Alerts**, **Google Open Source Insights (`api.deps.dev/v3`)**, **OpenSSF Scorecard**, and **OSV / PyPI / npm advisory checks**.
 3. **Follow-Up on Identified Known Vulnerabilities:** Every alert is logged in `compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md`, scored for reachability and severity (CVSS/CWE), assigned a remediation owner, and tracked to patch or documented non-applicability.
 4. **Communicating Known Vulnerabilities to Users:** Warranted vulnerabilities are communicated via **GitHub Security Advisories** (requesting official CVE IDs via GitHub CNA with CWE/CPE metadata for Critical/High issues per CISA Secure by Design alignment), package registry advisories/releases (`PyPI` / `npm`), `CHANGELOG.md`, and `https://titancapitalforensics.com`.
 5. **Post-Release Known Vulnerability Monitoring:** Dependabot alerts and scheduled weekly OpenSSF Scorecard workflows run continuously on all released branches, supplemented by periodic `api.deps.dev/v3` checks for newly disclosed CVEs affecting released versions.
-6. **Continuous & Repeated Pre-Release Security Testing:** Automated CI workflows (`ci.yml`, `scorecard.yml`, `release.yml`) execute full test suites, strict linting, SHA-pinned GitHub Actions hygiene, and provenance verification on every pull request and release tag.
+6. **Continuous & Repeated Pre-Release Security Testing:** Automated CI workflows (`ci.yml`, `scorecard.yml`, `publish-pypi.yml`, `publish-npm.yml`, and weekly `dependabot.yml`) execute full test suites, strict linting, SHA-pinned GitHub Actions hygiene, and provenance verification on every pull request and release tag.
 7. **Pre-Release Risk Verification Gate:** No release tag may be published until CI is 100% green, zero Critical/High unmitigated CVEs exist in the SBOM, and provenance generation succeeds.
 8. **Exporting Risk Information to Third Parties:** Machine-readable **CycloneDX 1.5 SBOMs** (`compliance/sbom/`) and our public **Known Vulnerabilities Tracking Log** (`compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md`) provide transparent, structured third-party risk disclosure; private advisories coordinate embargoed disclosure prior to public CVE publication.
 
