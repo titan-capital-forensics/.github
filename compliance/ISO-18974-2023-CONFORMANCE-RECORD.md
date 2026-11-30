@@ -15,11 +15,11 @@
 | # | Clause | Official OpenChain ISO/IEC 18974:2023 Requirement | Status | Primary Verifiable Evidence |
 | :-: | :--- | :--- | :---: | :--- |
 | 01 | `4.1.1` | Documented policy governing open source security assurance of Supplied Software | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.1) |
-| 02 | `4.1.1` | Documented procedure to communicate existence of policy to all Program Participants | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.2); mirrored on GitLab & linked in `profile/README.md`, `SECURITY.md`, `CONTRIBUTING.md` |
+| 02 | `4.1.1` | Documented procedure to communicate existence of policy to all Program Participants | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.2) + signed acknowledgement log in `PARTICIPANT_COMPETENCE_AND_POLICY_ACKNOWLEDGEMENT_RECORD.md` |
 | 03 | `4.1.2` | Identified roles and responsibilities affecting Program performance and effectiveness | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.3) |
-| 04 | `4.1.2` | Identified and documented competencies required for each role | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.3 Role Table) |
+| 04 | `4.1.2` | Identified and documented competencies required for each role | **YES** | Measurable pass/fail criteria `C-01..C-04` in `PARTICIPANT_COMPETENCE_AND_POLICY_ACKNOWLEDGEMENT_RECORD.md` |
 | 05 | `4.1.2` | Identified and documented list of Program Participants and how they fill roles | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.3 — Shady Ismail, Security Assurance Officer) |
-| 06 | `4.1.2` | Documented assessed competence for each Program Participant | **YES** | `OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md` (§ 1.3 Assessed Competence Evidence) |
+| 06 | `4.1.2` | Documented assessed competence for each Program Participant | **YES** | Dated `4/4 PASS` assessment table (`2026-11-30`) in `PARTICIPANT_COMPETENCE_AND_POLICY_ACKNOWLEDGEMENT_RECORD.md` |
 | 07 | `4.1.2` | Method to document periodic reviews and changes made to processes | **YES** | Immutable Git commit history + dated entries in this Conformance Record |
 | 08 | `4.1.2` | Method to verify processes align with current company best practices and staff assignments | **YES** | Mandatory 18-month & material-change review procedure (§ 1.3) |
 | 09 | `4.1.3` | Program Participants aware of open source security assurance policy and where to find it | **YES** | Canonical `.github` publication + mandatory onboarding acknowledgement (§ 1.4) |
@@ -29,12 +29,12 @@
 | 13 | `4.1.4` | Written statement clearly defining scope and limits of the Program | **YES** | Explicit Supplied Software scope statement (§ 1.5) |
 | 14 | `4.1.4` | Set of metrics to measure Program performance | **YES** | Quantified KPIs `M1`–`M4` (§ 1.5) |
 | 15 | `4.1.4` | Documented Evidence from each review, update, or audit demonstrating continuous improvement | **YES** | Git history, CI run logs, OpenSSF `#17188`, `KNOWN_VULNERABILITIES_TRACKING_LOG.md` |
-| 16 | `4.1.5` | Method to identify structural and technical threats to Supplied Software | **YES** | Deterministic parser/boundary threat review (`<= 2 MiB`, `10s` timeout, Ed25519, zero-egress) (§ 1.6.1) |
+| 16 | `4.1.5` | Method to identify structural and technical threats to Supplied Software | **YES** | Published threat matrix (`T-01..T-06`) in `compliance/THREAT_MODEL_SUPPLIED_OSS.md` |
 | 17 | `4.1.5` | Method for detecting existence of Known Vulnerabilities in Supplied Software | **YES** | Dependabot + `api.deps.dev/v3` + OpenSSF Scorecard + OSV/PyPI/npm checks (§ 1.6.2) |
 | 18 | `4.1.5` | Method for following up on identified Known Vulnerabilities | **YES** | Triage SLA & tracking log workflow (§ 1.6.3 & `SECURITY.md`) |
 | 19 | `4.1.5` | Method to communicate identified Known Vulnerabilities to customer base when warranted | **YES** | GitHub Security Advisories / CVE CNA + PyPI/npm + `CHANGELOG.md` (§ 1.6.4) |
 | 20 | `4.1.5` | Method for analyzing Supplied Software for newly published Known Vulnerabilities post-release | **YES** | Continuous Dependabot + scheduled weekly OpenSSF Scorecard + periodic `deps.dev` audits (§ 1.6.5) |
-| 21 | `4.1.5` | Method for continuous and repeated Security Testing applied before release | **YES** | GitHub Actions `ci.yml` & `scorecard.yml` executed on every push/PR/tag (§ 1.6.6) |
+| 21 | `4.1.5` | Method for continuous and repeated Security Testing applied before release | **YES** | Active `ci.yml`, `scorecard.yml`, `dependabot.yml`, `publish-pypi.yml` / `publish-npm.yml` across both repos |
 | 22 | `4.1.5` | Method to verify identified risks have been addressed before release | **YES** | Mandatory pre-release CI + zero-Critical/High-CVE + Sigstore gate (§ 1.6.7) |
 | 23 | `4.1.5` | Method to export information about identified risks to third parties as appropriate | **YES** | Public CycloneDX 1.5 SBOMs (`compliance/sbom/`) + `KNOWN_VULNERABILITIES_TRACKING_LOG.md` + GitHub Advisories (§ 1.6.8) |
 | 24 | `4.2.1` | Method allowing third parties to make Known or Newly Discovered Vulnerability inquiries | **YES** | GitHub Private Vulnerability Reporting + `audit@titancapitalforensics.com` + RFC 9116 `security.txt` + OpenPGP key (`SECURITY.md`) |
@@ -49,6 +49,14 @@
 | 33 | `4.3.2` | Open source component records tracking identified Known Vulnerabilities and actions taken (including no action required) | **YES** | `compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md` (verified `0` advisories on `2026-11-27` & `2026-11-30`) |
 | 34 | `4.4.1` | Documentation confirming Program meets all requirements of ISO/IEC 18974:2023 | **YES** | This signed `35/35` Conformance Record |
 | 35 | `4.4.2` | Documentation confirming Program conformance reviewed within the last 18 months | **YES** | Reviewed `2026-11-30`; next scheduled review `2028-05-30` |
+
+---
+
+## Process Review, Alignment & Continuous Improvement Change Log (`ISO/IEC 18974 § 4.1.2 & § 4.1.4`)
+
+| Review Date | Audit Scope | Findings Identified | Corrective Actions Implemented & Verified |
+| :---: | :--- | :--- | :--- |
+| `2026-11-30` | Pre-Certification Adversarial Audit (`35/35` clauses + live GitHub API & `deps.dev` check) | (1) GitHub Private Vulnerability Reporting was `disabled` on `titan-statutory-cli`; (2) neither repo had `.github/dependabot.yml`; (3) `titan-statutory-cli` lacked `scorecard.yml`; (4) workflow filename reference needed exact alignment (`publish-pypi.yml` / `publish-npm.yml`); (5) needed dedicated measurable competence/acknowledgement log and structural threat model artifacts. | (1) Enabled Private Vulnerability Reporting via GitHub API on `titan-statutory-cli` (verified `enabled: true` on 2/2 repos); (2) committed weekly `.github/dependabot.yml` to both repos; (3) added SHA-pinned `scorecard.yml` to `titan-statutory-cli`; (4) corrected workflow filenames; (5) published `PARTICIPANT_COMPETENCE_AND_POLICY_ACKNOWLEDGEMENT_RECORD.md` and `THREAT_MODEL_SUPPLIED_OSS.md`. |
 
 ---
 
