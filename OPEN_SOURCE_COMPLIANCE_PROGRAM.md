@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://raw.githubusercontent.com/OpenChain-Project/Image-Assets/master/Official/Conformance-Badge/ISO-IEC-5230-2020/OpenChain-ISOIEC5230-November-2024-badge.png" alt="OpenChain ISO/IEC 5230:2020 Self-Certified Conformant" height="72" />
+  <img src="https://raw.githubusercontent.com/titan-capital-forensics/.github/main/assets/openchain-iso5230-2020-badge.png" alt="OpenChain ISO/IEC 5230:2020 Self-Certified Conformant" height="84" />
 </p>
 
 # Open Source License Compliance Program (ISO/IEC 5230:2020)
