@@ -38,3 +38,12 @@ TITAN Capital Forensics LLC authorizes good-faith security testing on its public
 
 ## 4. Open Source License Compliance Inquiries
 Third-party inquiries regarding open source licenses, attribution, or SBOM records under our OpenChain ISO/IEC 5230:2020 program may also be directed to `audit@titancapitalforensics.com` (see [`OPEN_SOURCE_COMPLIANCE_PROGRAM.md`](./OPEN_SOURCE_COMPLIANCE_PROGRAM.md)).
+
+
+---
+
+## Open Source Security Assurance Program (`ISO/IEC 18974:2023`)
+- **Policy & Procedures:** [`OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md`](OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md)
+- **Structural Threat Model:** [`compliance/THREAT_MODEL_SUPPLIED_OSS.md`](compliance/THREAT_MODEL_SUPPLIED_OSS.md)
+- **Known Vulnerabilities Tracking Log:** [`compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md`](compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md)
+- **35/35 Conformance Record:** [`compliance/ISO-18974-2023-CONFORMANCE-RECORD.md`](compliance/ISO-18974-2023-CONFORMANCE-RECORD.md)
