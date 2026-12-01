@@ -14,7 +14,7 @@ Albuquerque, New Mexico, USA (NM SOS Business ID `0008141707` · D-U-N-S® `15-0
 [![npm](https://img.shields.io/npm/v/@titan-capital-forensics/statutory-cli?label=npm&color=1f5e4b)](https://www.npmjs.com/package/@titan-capital-forensics/statutory-cli)
 
 [![MDN HTTP Observatory](https://img.shields.io/badge/MDN%20Observatory-A%2B%20(125%2F100)-brightgreen.svg)](https://developer.mozilla.org/en-US/observatory/analyze?host=titancapitalforensics.com)
-[![internet.nl](https://img.shields.io/badge/internet.nl-95%25%20Web%20%C2%B7%2077%25%20Mail-2ea44f.svg)](https://internet.nl/site/titancapitalforensics.com/4449186/)
+[![internet.nl](https://img.shields.io/badge/internet.nl-95%25%20Web-2ea44f.svg)](https://internet.nl/site/titancapitalforensics.com/4449186/)
 [![HSTS Preload](https://img.shields.io/badge/HSTS%20Preload-Pending%20Inclusion-006699.svg)](https://hstspreload.org/?domain=titancapitalforensics.com)
 [![RFC 9116 security.txt](https://img.shields.io/badge/RFC%209116%20security.txt-OpenPGP%20Signed-1f5e4b.svg)](https://titancapitalforensics.com/.well-known/security.txt)
 [![OASIS CSAF 2.0](https://img.shields.io/badge/OASIS%20CSAF%202.0-Trusted%20Provider%20(BSI%20Verified)-006699.svg)](https://titancapitalforensics.com/.well-known/csaf/provider-metadata.json)
