@@ -4,7 +4,7 @@
 Albuquerque, New Mexico, USA (NM SOS Business ID `0008141707` · D-U-N-S® `15-013-4411`) · [titancapitalforensics.com](https://titancapitalforensics.com) · [Security Policy](https://github.com/titan-capital-forensics/.github/blob/main/SECURITY.md)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17188/badge)](https://www.bestpractices.dev/en/projects/17188)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/titan-capital-forensics/titan-statutory-cli/badge)](https://scorecard.dev/viewer/?uri=github.com/titan-capital-forensics/titan-statutory-mcp-gate)
+[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/titan-capital-forensics/titan-statutory-mcp-gate?label=openssf%20scorecard)](https://scorecard.dev/viewer/?uri=github.com/titan-capital-forensics/titan-statutory-mcp-gate)
 [![REUSE 3.3](https://img.shields.io/badge/REUSE%203.3-compliant-brightgreen.svg)](https://api.reuse.software/info/github.com/titan-capital-forensics/titan-statutory-mcp-gate)
 [![OpenChain ISO/IEC 5230:2020](https://img.shields.io/badge/OpenChain-ISO%2FIEC%205230%3A2020%20Conformant-006699.svg)](https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_COMPLIANCE_PROGRAM.md)
 [![OpenChain ISO/IEC 18974:2023](https://img.shields.io/badge/OpenChain-ISO%2FIEC%2018974%3A2023%20Conformant-006699.svg)](https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md)
