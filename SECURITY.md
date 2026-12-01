@@ -61,3 +61,10 @@ Third-party inquiries regarding open source licenses, attribution, or SBOM recor
 - **Structural Threat Model:** [`compliance/THREAT_MODEL_SUPPLIED_OSS.md`](compliance/THREAT_MODEL_SUPPLIED_OSS.md)
 - **Known Vulnerabilities Tracking Log:** [`compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md`](compliance/KNOWN_VULNERABILITIES_TRACKING_LOG.md)
 - **35/35 Conformance Record:** [`compliance/ISO-18974-2023-CONFORMANCE-RECORD.md`](compliance/ISO-18974-2023-CONFORMANCE-RECORD.md)
+
+---
+
+## 5. Enterprise Trust Center & Cryptographic Build Verification
+- **Enterprise Security & Procurement Trust Center (Tier 1–3 Proofs, Zero-Egress DFD, NDA Procurement Pack):** [`TRUST_CENTER.md`](./TRUST_CENTER.md)
+- **Deterministic Builds & SBOMs:** Public releases run dual independent builds (`SOURCE_DATE_EPOCH` + wall-clock skew) verified to zero byte delta via `diffoscope` alongside deterministic CycloneDX 1.5 SBOMs bound to artifact SHA-256 digests.
+- **Cryptographic Vector Testing & Formal Verification:** *Not FIPS 140-2/140-3 or NIST CMVP/ACVP lab-validated.* Public verification components are tested offline against vendored RFC 8032, NIST FIPS 180-4 (ACVP-format), and Wycheproof-class negative vectors alongside scoped TLA+ TLC fail-closed model checking.
