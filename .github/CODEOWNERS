@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 TITAN Capital Forensics LLC
+# SPDX-License-Identifier: Apache-2.0
+#
+# Orthogonal ownership split for organization defaults.
+# Note: Branch protection does not enforce CODEOWNERS approval while bus_factor = 1
+# so single-maintainer maintenance cannot deadlock; review enforcement activates
+# automatically once an independent Co-Maintainer is onboarded.
+
+# Organization profile & public metadata
+/profile/                       @shady-ismail-titan
+/README.md                      @shady-ismail-titan
+
+# Governance, compliance & security policy
+/GOVERNANCE.md                  @shady-ismail-titan
+/MAINTAINERS.md                 @shady-ismail-titan
+/CUSTODIAN.md                   @shady-ismail-titan
+/SECURITY.md                    @shady-ismail-titan
+/compliance/                    @shady-ismail-titan
+/OPEN_SOURCE_*.md               @shady-ismail-titan
+
+# Automation workflows
+/.github/workflows/             @shady-ismail-titan
