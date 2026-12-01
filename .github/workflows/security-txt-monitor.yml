@@ -1,4 +1,4 @@
-name: RFC 9116 security.txt Integrity & Expiry Monitor
+name: RFC 9116 security.txt, OASIS CSAF 2.0 & OpenVEX Integrity Monitor
 
 on:
   schedule:
@@ -11,7 +11,7 @@ jobs:
   verify-security-txt:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify live OpenPGP-signed security.txt and Expires window
+      - name: Verify live OpenPGP-signed security.txt, OASIS CSAF 2.0, and OpenVEX v0.2.0
         run: |
           set -euo pipefail
           curl -fsSL https://titancapitalforensics.com/.well-known/pgp-key.txt -o /tmp/titan.asc
@@ -19,15 +19,44 @@ jobs:
           gpg --import /tmp/titan.asc
           gpg --fingerprint F38185B9E58B9AA560D9A0AC3DEEC6D7518051E1
           gpg --verify /tmp/security.txt
+
+          curl -fsSL https://titancapitalforensics.com/.well-known/csaf/provider-metadata.json -o /tmp/pmd.json
+          curl -fsSL https://titancapitalforensics.com/.well-known/csaf/white/2026/titan-2026-0001.json -o /tmp/adv.json
+          curl -fsSL https://titancapitalforensics.com/.well-known/csaf/white/2026/titan-2026-0001.json.asc -o /tmp/adv.json.asc
+          curl -fsSL https://titancapitalforensics.com/.well-known/csaf/white/2026/titan-2026-0001.json.sha256 -o /tmp/adv.sha256
+          gpg --verify /tmp/adv.json.asc /tmp/adv.json
+
+          curl -fsSL https://titancapitalforensics.com/.well-known/openvex/titan-statutory-suite.openvex.json -o /tmp/vex.json
+          curl -fsSL https://titancapitalforensics.com/.well-known/openvex/titan-statutory-suite.openvex.json.asc -o /tmp/vex.json.asc
+          curl -fsSL https://titancapitalforensics.com/.well-known/openvex/titan-statutory-suite.openvex.json.sha256 -o /tmp/vex.sha256
+          gpg --verify /tmp/vex.json.asc /tmp/vex.json
+
           python3 - <<'EOF'
-          import datetime, re, sys
+          import datetime, hashlib, json, re, sys
+
           txt = open("/tmp/security.txt", encoding="utf-8").read()
           m = re.search(r"^Expires:\s*(\S+)", txt, re.M)
           assert m, "Missing Expires field in security.txt"
+          assert re.search(r"^CSAF:\s*https://titancapitalforensics\.com/\.well-known/csaf/provider-metadata\.json$", txt, re.M), "Missing CSAF pointer in security.txt"
           exp = datetime.datetime.fromisoformat(m.group(1).replace("Z", "+00:00"))
           now = datetime.datetime.now(datetime.timezone.utc)
           days_left = (exp - now).days
-          print(f"security.txt OpenPGP signature VALID | Expires={exp.isoformat()} | days_left={days_left}")
+
+          pmd = json.load(open("/tmp/pmd.json", encoding="utf-8"))
+          assert pmd.get("role") == "csaf_trusted_provider", f"Unexpected CSAF role: {pmd.get('role')}"
+          assert pmd.get("metadata_version") == "2.0", "Unexpected CSAF metadata_version"
+
+          adv_sha = hashlib.sha256(open("/tmp/adv.json", "rb").read()).hexdigest()
+          adv_decl = open("/tmp/adv.sha256", encoding="utf-8").read().split()[0]
+          assert adv_sha == adv_decl, f"CSAF SHA-256 mismatch: {adv_sha} != {adv_decl}"
+
+          vex = json.load(open("/tmp/vex.json", encoding="utf-8"))
+          assert vex.get("@context") == "https://openvex.dev/ns/v0.2.0", "Unexpected OpenVEX @context"
+          vex_sha = hashlib.sha256(open("/tmp/vex.json", "rb").read()).hexdigest()
+          vex_decl = open("/tmp/vex.sha256", encoding="utf-8").read().split()[0]
+          assert vex_sha == vex_decl, f"OpenVEX SHA-256 mismatch: {vex_sha} != {vex_decl}"
+
+          print(f"ALL TRUST ENDPOINTS VALID | security.txt days_left={days_left} | CSAF=csaf_trusted_provider | OpenVEX=v0.2.0")
           if days_left < 45:
               print("::error::security.txt expires in fewer than 45 days — re-sign and rotate Expires!")
               sys.exit(1)

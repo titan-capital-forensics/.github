@@ -2,6 +2,8 @@
 
 **Organization:** TITAN Capital Forensics LLC (Albuquerque, New Mexico, USA — NM SOS Business ID `0008141707`)  
 **RFC 9116 Machine-Readable Pointer:** `https://titancapitalforensics.com/.well-known/security.txt`  
+**OASIS CSAF 2.0 Trusted Provider:** `https://titancapitalforensics.com/.well-known/csaf/provider-metadata.json`  
+**OpenVEX v0.2.0 Baseline:** `https://titancapitalforensics.com/.well-known/openvex/titan-statutory-suite.openvex.json`  
 **Security Contact:** `audit@titancapitalforensics.com`  
 **OpenPGP Authority Key:** `https://titancapitalforensics.com/.well-known/pgp-key.txt`  
 **OpenPGP Authority Fingerprint:** `F38185B9E58B9AA560D9A0AC3DEEC6D7518051E1` (`https://keyoxide.org/F38185B9E58B9AA560D9A0AC3DEEC6D7518051E1`)
@@ -9,7 +11,7 @@
 ---
 
 ## 1. Reporting a Vulnerability
-We welcome good-faith security research on all public repositories, packages (`titan-statutory-mcp-gate`, `@titan-capital-forensics/statutory-cli`), and endpoints operated by TITAN Capital Forensics LLC.
+We welcome good-faith security research on all public repositories, packages (`titan-statutory-mcp-gate`, `titan-statutory-gate`), and endpoints operated by TITAN Capital Forensics LLC.
 
 - **Preferred Channel (Repositories):** Use GitHub **Private Vulnerability Reporting** (Security Advisories) directly on the affected repository under `https://github.com/titan-capital-forensics`.
 - **Direct Email Channel:** Email `audit@titancapitalforensics.com` (optionally encrypted with our published OpenPGP key at `https://titancapitalforensics.com/.well-known/pgp-key.txt`).
@@ -26,6 +28,7 @@ Please include:
 - **Triage & Assessment:** Within **5 business days**.
 - **Remediation & Coordinated Disclosure:** Target fix within **30 days** for Critical/High findings and **90 days** maximum coordinated disclosure window.
 - **CVE Transparency (ISO/IEC 29147 & CVE Program Alignment):** For any Critical or High severity vulnerability requiring user action or showing active exploitation, TITAN will request a CVE identifier via GitHub Security Advisories (CNA) containing accurate **CWE** and **CPE** metadata.
+- **Machine-Readable Advisories & VEX (OASIS CSAF 2.0 & OpenVEX v0.2.0):** Security advisories and vulnerability exploitability statuses are published via our BSI `csaf_checker`-verified **OASIS CSAF 2.0 Trusted Provider** (`https://titancapitalforensics.com/.well-known/csaf/provider-metadata.json`, RFC 8322 ROLIE feed + directory listing + SHA-256/SHA-512 + OpenPGP `.asc` signatures) and our signed **OpenVEX v0.2.0** baseline (`https://titancapitalforensics.com/.well-known/openvex/titan-statutory-suite.openvex.json`).
 
 ---
 
