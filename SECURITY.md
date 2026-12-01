@@ -3,6 +3,7 @@
 **Organization:** TITAN Capital Forensics LLC (Albuquerque, New Mexico, USA — NM SOS Business ID `0008141707`)  
 **RFC 9116 Machine-Readable Pointer:** `https://titancapitalforensics.com/.well-known/security.txt`  
 **Security Contact:** `audit@titancapitalforensics.com`  
+**OpenPGP Authority Key:** `https://titancapitalforensics.com/.well-known/pgp-key.txt`  
 **OpenPGP Authority Fingerprint:** `F38185B9E58B9AA560D9A0AC3DEEC6D7518051E1` (`https://keyoxide.org/F38185B9E58B9AA560D9A0AC3DEEC6D7518051E1`)
 
 ---
@@ -11,7 +12,7 @@
 We welcome good-faith security research on all public repositories, packages (`titan-statutory-mcp-gate`, `@titan-capital-forensics/statutory-cli`), and endpoints operated by TITAN Capital Forensics LLC.
 
 - **Preferred Channel (Repositories):** Use GitHub **Private Vulnerability Reporting** (Security Advisories) directly on the affected repository under `https://github.com/titan-capital-forensics`.
-- **Direct Email Channel:** Email `audit@titancapitalforensics.com` (optionally encrypted with our published OpenPGP key above).
+- **Direct Email Channel:** Email `audit@titancapitalforensics.com` (optionally encrypted with our published OpenPGP key at `https://titancapitalforensics.com/.well-known/pgp-key.txt`).
 
 Please include:
 1. Affected package/repository version or endpoint URL;
@@ -21,24 +22,34 @@ Please include:
 ---
 
 ## 2. Response & Disclosure Timeline
-- **Acknowledgement:** Within **2 business days**.
+- **Acknowledgement:** Within **2 business days** (guaranteed initial response within **14 calendar days**).
 - **Triage & Assessment:** Within **5 business days**.
-- **Remediation & Coordinated Disclosure:** Target fix within **30 days** for Critical/High findings (and **90 days** maximum coordinated disclosure window).
-- **CVE Transparency (CISA Secure by Design Alignment):** For any Critical or High severity vulnerability requiring user action or showing active exploitation, TITAN will request a CVE identifier via GitHub Security Advisories (CNA) containing accurate **CWE** and **CPE** metadata.
+- **Remediation & Coordinated Disclosure:** Target fix within **30 days** for Critical/High findings and **90 days** maximum coordinated disclosure window.
+- **CVE Transparency (ISO/IEC 29147 & CVE Program Alignment):** For any Critical or High severity vulnerability requiring user action or showing active exploitation, TITAN will request a CVE identifier via GitHub Security Advisories (CNA) containing accurate **CWE** and **CPE** metadata.
 
 ---
 
-## 3. Safe Harbor
-TITAN Capital Forensics LLC authorizes good-faith security testing on its public software and endpoints strictly in accordance with this policy. We will not initiate, recommend, or pursue legal action against security researchers who:
-- Make a good-faith effort to avoid privacy violations, service disruption, denial-of-service, or destruction/alteration of data;
-- Report discovered vulnerabilities promptly through the channels above; and
-- Allow reasonable time for remediation before public disclosure.
+## 3. Safe Harbor (disclose.io Core Terms)
+TITAN Capital Forensics LLC authorizes good-faith security research on its public software and endpoints strictly in accordance with this policy. When conducting vulnerability research according to this policy, we consider such research to be:
+
+- **Authorized** in view of any applicable anti-hacking laws, including the Computer Fraud and Abuse Act (CFAA), and we will not initiate or support legal action against you for accidental, good-faith violations of this policy;
+- **Authorized** in view of any relevant anti-circumvention laws, including the Digital Millennium Copyright Act (DMCA), and we will not bring a claim against you for circumvention of technology controls;
+- **Exempt** from restrictions in our Terms of Service or Acceptable Use Policy that would interfere with conducting security research, and we waive those restrictions on a limited basis for work done under this policy; and
+- **Lawful, helpful to the overall security of the Internet, and conducted in good faith.**
+
+If legal action is initiated by a third party against you in connection with activities conducted in good faith under this policy, TITAN Capital Forensics LLC will take steps to make it known that your actions were conducted in compliance with this policy.
+
+To remain within Safe Harbor, researchers must:
+- Make a good-faith effort to avoid privacy violations, service disruption, denial-of-service, social engineering, or destruction/alteration of data;
+- Report discovered vulnerabilities promptly through the official channels listed in Section 1; and
+- Allow reasonable time for remediation (coordinated 90-day disclosure window) before public disclosure.
+
+*Note: This is a coordinated Vulnerability Disclosure Policy (VDP); financial bug bounties and swag are not currently offered.*
 
 ---
 
 ## 4. Open Source License Compliance Inquiries
 Third-party inquiries regarding open source licenses, attribution, or SBOM records under our OpenChain ISO/IEC 5230:2020 program may also be directed to `audit@titancapitalforensics.com` (see [`OPEN_SOURCE_COMPLIANCE_PROGRAM.md`](./OPEN_SOURCE_COMPLIANCE_PROGRAM.md)).
-
 
 ---
 
