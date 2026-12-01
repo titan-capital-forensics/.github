@@ -13,14 +13,7 @@ Albuquerque, New Mexico, USA (NM SOS Business ID `0008141707` · D-U-N-S® `15-0
 [![npm](https://img.shields.io/npm/v/@titan-capital-forensics/statutory-cli?label=npm&color=1f5e4b)](https://www.npmjs.com/package/@titan-capital-forensics/statutory-cli)
 
 
-<p align="left">
-  <a href="https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_COMPLIANCE_PROGRAM.md">
-    <img src="https://raw.githubusercontent.com/titan-capital-forensics/.github/main/assets/openchain-iso5230-2020-badge.png" alt="OpenChain ISO/IEC 5230:2020 Self-Certified Conformant" height="80" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md">
-    <img src="https://raw.githubusercontent.com/titan-capital-forensics/.github/main/assets/openchain-iso18974-2023-badge.png" alt="OpenChain ISO/IEC 18974:2023 Self-Certified Conformant" height="80" />
-  </a>
-</p>
+<p align="left"><a href="https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_COMPLIANCE_PROGRAM.md"><img src="https://raw.githubusercontent.com/titan-capital-forensics/.github/main/assets/openchain-iso5230-2020-badge.png" alt="OpenChain ISO/IEC 5230:2020 Self-Certified Conformant" height="80" /></a>&nbsp;&nbsp;<a href="https://github.com/titan-capital-forensics/.github/blob/main/OPEN_SOURCE_SECURITY_ASSURANCE_PROGRAM.md"><img src="https://raw.githubusercontent.com/titan-capital-forensics/.github/main/assets/openchain-iso18974-2023-badge.png" alt="OpenChain ISO/IEC 18974:2023 Self-Certified Conformant" height="80" /></a></p>
 
 ---
 
