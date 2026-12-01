@@ -1,0 +1,34 @@
+name: RFC 9116 security.txt Integrity & Expiry Monitor
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify-security-txt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify live OpenPGP-signed security.txt and Expires window
+        run: |
+          set -euo pipefail
+          curl -fsSL https://titancapitalforensics.com/.well-known/pgp-key.txt -o /tmp/titan.asc
+          curl -fsSL https://titancapitalforensics.com/.well-known/security.txt -o /tmp/security.txt
+          gpg --import /tmp/titan.asc
+          gpg --fingerprint F38185B9E58B9AA560D9A0AC3DEEC6D7518051E1
+          gpg --verify /tmp/security.txt
+          python3 - <<'EOF'
+          import datetime, re, sys
+          txt = open("/tmp/security.txt", encoding="utf-8").read()
+          m = re.search(r"^Expires:\s*(\S+)", txt, re.M)
+          assert m, "Missing Expires field in security.txt"
+          exp = datetime.datetime.fromisoformat(m.group(1).replace("Z", "+00:00"))
+          now = datetime.datetime.now(datetime.timezone.utc)
+          days_left = (exp - now).days
+          print(f"security.txt OpenPGP signature VALID | Expires={exp.isoformat()} | days_left={days_left}")
+          if days_left < 45:
+              print("::error::security.txt expires in fewer than 45 days — re-sign and rotate Expires!")
+              sys.exit(1)
+          EOF
